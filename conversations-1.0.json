@@ -1,0 +1,275 @@
+[
+  {
+    "id": "conversation1",
+    "timestamp": 320,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation2",
+    "timestamp": 1800,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Information Gathering",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation3",
+    "timestamp": 4200,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Information Gathering",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation4",
+    "timestamp": 600,
+    "steps": [
+      "Warm Greeting",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation5",
+    "timestamp": 900,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation6",
+    "timestamp": 240,
+    "steps": [
+      "Warm Greeting",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation7",
+    "timestamp": 3600,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Information Gathering",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation8",
+    "timestamp": 1500,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation9",
+    "timestamp": 2100,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation10",
+    "timestamp": 480,
+    "steps": [
+      "Warm Greeting",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation11",
+    "timestamp": 2700,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation12",
+    "timestamp": 600,
+    "steps": [
+      "Warm Greeting",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation13",
+    "timestamp": 360,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation14",
+    "timestamp": 5400,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Information Gathering",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation15",
+    "timestamp": 1200,
+    "steps": [
+      "Warm Greeting",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation16",
+    "timestamp": 300,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation17",
+    "timestamp": 180,
+    "steps": [
+      "Warm Greeting",
+      "Customer Issue Verification",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation18",
+    "timestamp": 2400,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation19",
+    "timestamp": 900,
+    "steps": [
+      "Warm Greeting",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Relay Resolution Steps",
+      "Customer Satisfaction",
+      "Relay Closure"
+    ]
+  },
+  {
+    "id": "conversation20",
+    "timestamp": 3600,
+    "steps": [
+      "Warm Greeting",
+      "Customer Identity Verification",
+      "Customer Issue Verification",
+      "Information Gathering",
+      "Issue Confirmation",
+      "Effective Troubleshooting",
+      "Relay Resolution Steps",
+      "Relay Closure"
+    ]
+  }
+]
